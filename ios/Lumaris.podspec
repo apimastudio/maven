@@ -16,7 +16,7 @@ LUMARIS_FROM_SOURCE = ENV['LUMARIS_DEV'] == '1'
 
 Pod::Spec.new do |s|
   s.name             = 'Lumaris'
-  s.version          = '0.4.0'
+  s.version          = '0.5.0'
   s.summary          = 'Real-time AR makeup for iOS video calls.'
   s.description      = <<~DESC
     Face tracking, a native landmark pipeline and eight GLSL makeup layers,
@@ -260,6 +260,32 @@ Pod::Spec.new do |s|
   # nothing in this repository should be read as evidence that MediaPipe
   # runs. What is verified is that it *compiles*: MediaPipeFaceTracker.swift
   # is built against the real headers on every lint.
+
+  # The Agora video-filter extension: makeup inside Agora's own capture
+  # path, for apps on agora_rtc_engine (Flutter), React Native or Unity.
+  # Depends on no Agora pod -- the host's Agora is found at runtime -- and
+  # shares Core's licence gate by linking into the same binary.
+  s.subspec 'AgoraExtension' do |ext|
+    if LUMARIS_FROM_SOURCE
+      ext.source_files = [
+        'sdk/Sources/LumarisAgoraExtension/**/*.{cpp,h,mm}',
+      ]
+      ext.public_header_files = 'sdk/Sources/LumarisAgoraExtension/include/*.h'
+      ext.pod_target_xcconfig = {
+        'CLANG_CXX_LANGUAGE_STANDARD' => 'c++17',
+        'CLANG_CXX_LIBRARY' => 'libc++',
+        'GCC_PREPROCESSOR_DEFINITIONS' => '$(inherited) GLES_SILENCE_DEPRECATION=1',
+        # Source mode is for developing this repo, with Agora's pod in the
+        # build for its extension headers. The shipped binary needs none.
+        'HEADER_SEARCH_PATHS' => '"$(PODS_TARGET_SRCROOT)/sdk/Sources/LumarisAgoraExtension" "$(PODS_TARGET_SRCROOT)/sdk/Sources/LumarisAgoraExtension/core" "$(PODS_TARGET_SRCROOT)/sdk/Sources/LumarisCore" "$(PODS_TARGET_SRCROOT)/packaging/agora-headers"',
+      }
+    else
+      ext.vendored_frameworks = 'LumarisAgoraExtension.xcframework'
+    end
+    ext.libraries = 'c++'
+    ext.frameworks = 'OpenGLES', 'CoreVideo', 'Accelerate', 'UIKit'
+    ext.dependency 'Lumaris/Core'
+  end
 
   s.default_subspecs = 'Core'
 end
