@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.apima.lumaris",
+    "module": "lumaris-agora",
+    "version": "0.5.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.apima.lumaris",
+          "module": "lumaris",
+          "version": {
+            "requires": "0.5.2"
+          }
+        },
+        {
+          "group": "io.agora.rtc",
+          "module": "full-sdk",
+          "version": {
+            "requires": "4.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumaris-agora-0.5.2.aar",
+          "url": "lumaris-agora-0.5.2.aar",
+          "size": 8225,
+          "sha512": "e6a38c0dbe06394fdc284acf5345d93f515c17f384487d511bdda90276bdb63ef299b0d7a5c584a6f28ae834848d64925667d23d2acd96d7f0f1e109d2cb36cc",
+          "sha256": "a85f70f0ec399ad529802669e758ad0d16e2c0c89c0c6a0b601ae164beb68d90",
+          "sha1": "ad3ee8d1d0c152d8e5dcbe2f20c16a40cbd5c78d",
+          "md5": "ab3e42257086872612c8988c09a4f722"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.15.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-ktx",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "com.apima.lumaris",
+          "module": "lumaris",
+          "version": {
+            "requires": "0.5.2"
+          }
+        },
+        {
+          "group": "io.agora.rtc",
+          "module": "full-sdk",
+          "version": {
+            "requires": "4.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumaris-agora-0.5.2.aar",
+          "url": "lumaris-agora-0.5.2.aar",
+          "size": 8225,
+          "sha512": "e6a38c0dbe06394fdc284acf5345d93f515c17f384487d511bdda90276bdb63ef299b0d7a5c584a6f28ae834848d64925667d23d2acd96d7f0f1e109d2cb36cc",
+          "sha256": "a85f70f0ec399ad529802669e758ad0d16e2c0c89c0c6a0b601ae164beb68d90",
+          "sha1": "ad3ee8d1d0c152d8e5dcbe2f20c16a40cbd5c78d",
+          "md5": "ab3e42257086872612c8988c09a4f722"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lumaris-agora-0.5.2-javadoc.jar",
+          "url": "lumaris-agora-0.5.2-javadoc.jar",
+          "size": 276889,
+          "sha512": "1e1c6cba6edd655fce1ee5fcf82d9f4f1c740948cffaad7b7b402962dd6eb81c51a44188ffbe542e4d640ad56536b8e31d300afda2ccd6c44eb1cd821976df90",
+          "sha256": "0c5119bfea004ad71d61d616d098f3440addc5fbcdf69d6f407c6dd9639cbf7a",
+          "sha1": "b7fdf2eb012fb9caabbc8b319d084d525848f123",
+          "md5": "131fb3e9bea5ef6385a9812a171396f8"
+        }
+      ]
+    }
+  ]
+}
