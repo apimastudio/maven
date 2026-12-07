@@ -16,7 +16,7 @@ LUMARIS_FROM_SOURCE = ENV['LUMARIS_DEV'] == '1'
 
 Pod::Spec.new do |s|
   s.name             = 'Lumaris'
-  s.version          = '0.5.0'
+  s.version          = '0.5.1'
   s.summary          = 'Real-time AR makeup for iOS video calls.'
   s.description      = <<~DESC
     Face tracking, a native landmark pipeline and eight GLSL makeup layers,
