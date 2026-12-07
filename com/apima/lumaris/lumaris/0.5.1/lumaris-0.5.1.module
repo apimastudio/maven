@@ -1,0 +1,166 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.apima.lumaris",
+    "module": "lumaris",
+    "version": "0.5.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.11.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumaris-0.5.1.aar",
+          "url": "lumaris-0.5.1.aar",
+          "size": 6395772,
+          "sha512": "b0fb8e38499c81df27ba08eec1f79deccc9c10921f4340cb24862a4a9ebd69e209c4fed5a22e774c8c91aa6a0400b630669f3880cff3dbe33eff3fb0ef613ea3",
+          "sha256": "abcc895ea02e479feb4df4ce5670d799d32b90ea978864decbc0dbb8c7129d66",
+          "sha1": "1082757a8c3562d558c65bab10bac168805906d5",
+          "md5": "3cd1b92edfacee68ff59addef388cee7"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.15.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-ktx",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-core",
+          "version": {
+            "requires": "1.5.1"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2",
+          "version": {
+            "requires": "1.5.1"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-lifecycle",
+          "version": {
+            "requires": "1.5.1"
+          }
+        },
+        {
+          "group": "com.google.mediapipe",
+          "module": "tasks-vision",
+          "version": {
+            "requires": "0.10.29"
+          }
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.11.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lumaris-0.5.1.aar",
+          "url": "lumaris-0.5.1.aar",
+          "size": 6395772,
+          "sha512": "b0fb8e38499c81df27ba08eec1f79deccc9c10921f4340cb24862a4a9ebd69e209c4fed5a22e774c8c91aa6a0400b630669f3880cff3dbe33eff3fb0ef613ea3",
+          "sha256": "abcc895ea02e479feb4df4ce5670d799d32b90ea978864decbc0dbb8c7129d66",
+          "sha1": "1082757a8c3562d558c65bab10bac168805906d5",
+          "md5": "3cd1b92edfacee68ff59addef388cee7"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lumaris-0.5.1-javadoc.jar",
+          "url": "lumaris-0.5.1-javadoc.jar",
+          "size": 716393,
+          "sha512": "704ec45645751a3af6522e3b042231142f53313c5151382839cf34372d091fd8a0a3d91fbafa43777a0f3b17ddd9b7899a277b1528e14c5db708302479d1322b",
+          "sha256": "96cad9f7633b16b454305262022d92091a824497f26c845032d1635050af9b6c",
+          "sha1": "d65527a71995400cc7d06e54bee14de9d0a700fb",
+          "md5": "bdcb63d0af59a123b9f6dca2d4a2f267"
+        }
+      ]
+    }
+  ]
+}
